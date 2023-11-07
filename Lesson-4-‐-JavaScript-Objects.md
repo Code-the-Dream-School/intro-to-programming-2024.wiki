@@ -1,5 +1,3 @@
-# Week 4 - Objects
-
 # **Learning Objectives**
 
 - Object Basics
