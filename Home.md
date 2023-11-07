@@ -15,7 +15,7 @@ Students have access to [[Scrimba](https://scrimba.com/allcourses)](https://scri
 
 The interface probably will look a little different than other video-based learning tools (e.g. Treehouse, Udemy, etc.). Once logged in you can access the course library from the **Courses** link at the top-right menu. 
 
-![Screenshot 2023-09-26 at 11.07.37 AM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9ba12ccb-e282-47a8-9417-8d8d5dc50329/ac2467c1-d872-456b-aa64-6327c6e8022b/Screenshot_2023-09-26_at_11.07.37_AM.png)
+![Course Menu](Screenshot%202023-09-26%20at%2011.07.37%20AM.png)
 
 The Scrimba Courses Library page will show all courses and you can filter by Topic and choose the course you want to look at. Each week, there will be links to specific course lesson material that will cover the topics for that week.
 
