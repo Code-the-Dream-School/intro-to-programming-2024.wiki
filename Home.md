@@ -19,15 +19,15 @@ The interface probably will look a little different than other video-based learn
 
 The Scrimba Courses Library page will show all courses and you can filter by Topic and choose the course you want to look at. Each week, there will be links to specific course lesson material that will cover the topics for that week.
 
-![Screenshot 2023-09-26 at 11.08.44 AM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9ba12ccb-e282-47a8-9417-8d8d5dc50329/3e2aff14-61e0-4c50-b55d-f6b327aa7ece/Screenshot_2023-09-26_at_11.08.44_AM.png)
+![Scrimba Courses Library](https://github.com/Code-the-Dream-School/intro-to-programming-2024/blob/cc6378bb314a0abf9ca3dc2304ed315d702c3b82/Screenshot%25202023-09-26%2520at%252011.08.44%2520AM.png)
 
-[]()
+
 
 ### Scrimba Lesson Interface
 
 In order to see a particular course’s lesson content you have to first “enroll” in the course. This is just clicking the Get Started! button.
 
-![Screenshot 2023-09-26 at 11.14.09 AM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9ba12ccb-e282-47a8-9417-8d8d5dc50329/c8667102-9ab8-4e30-92f5-e0705af17a9e/Screenshot_2023-09-26_at_11.14.09_AM.png)
+![Get Started Button](https://github.com/Code-the-Dream-School/intro-to-programming-2024/blob/cc6378bb314a0abf9ca3dc2304ed315d702c3b82/Screenshot%25202023-09-26%2520at%252011.14.09%2520AM.png)
 
 Afterward, a course menu at the top will allow you to navigate to each lesson
 
