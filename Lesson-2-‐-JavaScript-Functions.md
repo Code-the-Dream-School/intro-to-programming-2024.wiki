@@ -1,5 +1,3 @@
-# Week 2 - Functions
-
 # **Learning Objectives**
 
 - Encapsulate code with Functions
