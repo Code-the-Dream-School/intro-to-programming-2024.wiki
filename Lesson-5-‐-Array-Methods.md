@@ -8,7 +8,7 @@
 
 # **Lesson Materials**
 
-- [**[Scrimba - JS Deep Dive - Arrays](https://scrimba.com/playlist/p7waXtk)**](https://scrimba.com/playlist/p7waXtk)
+- [Scrimba - JS Deep Dive - Arrays](https://scrimba.com/playlist/p7waXtk)
 - **NOTE: Watch only the rest of the videos in the playlist.**
 
 # Callbacks
@@ -37,7 +37,7 @@ In this example, the **`addNumbers`** function takes two numbers **`a`** and **`
 
 This demonstrates how callbacks can be used to pass control from one function to another, allowing you to specify what should happen after a specific operation (in this case, addition) is complete.
 
-https://www.youtube.com/watch?v=7UMuJMiNjSk&t=98s
+Watch this video on the mistake with functions every developer makes, because remember **making mistakes is a great way to learn!** [YouTube Video Link](https://www.youtube.com/watch?v=7UMuJMiNjSk&t=98s)
 
 Callbacks are a versatile and powerful concept in programming, and they can be used in various scenarios. Here are some common situations where callbacks are useful:
 
@@ -66,7 +66,7 @@ You can create your own higher-order functions or you can use many of the built-
 
 Arrays have many methods and one category of methods it has are iterative which means they will iterate through the array and execute the callback function you pass to it for every element in the array.
 
-Examples would be the f[[orEach()](https://javascript.info/array-methods#iterate-foreach)](https://javascript.info/array-methods#iterate-foreach), [[map()](https://javascript.info/array-methods#map)](https://javascript.info/array-methods#map), [[filter()](https://javascript.info/array-methods#filter)](https://javascript.info/array-methods#filter), and others.
+Examples would be the [forEach()](https://javascript.info/array-methods#iterate-foreach), [map()](https://javascript.info/array-methods#map), [filter()](https://javascript.info/array-methods#filter), and others.
 
 ### The forEach() method
 
