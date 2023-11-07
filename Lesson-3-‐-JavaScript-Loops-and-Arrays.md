@@ -1,5 +1,3 @@
-# Week 3 - Loops and Arrays
-
 # **Learning Objectives**
 
 - Simplify Repetitive Tasks with Loops
