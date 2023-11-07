@@ -39,24 +39,8 @@ You can either use the written Odin Project lessons and/or the video lessons in 
 
 For the Odin Project, Go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there too.
 
-- **[[Problem-Solving](https://github.com/Code-the-Dream-School/intro-to-programming-borr/wiki/Foundations:-Problem-Solving)](https://github.com/Code-the-Dream-School/intro-to-programming-borr/wiki/Foundations:-Problem-Solving)**
-- **[[The Odin Project – Fundamentals Part 1](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-1)](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-1)**
-- **[[The Odin Project – Fundamentals Part 2](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-2)](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-2)**
-- [**[Scrimba - JS Deep Dive - Variables and Strings](https://scrimba.com/playlist/pP4kQtV)**](https://scrimba.com/playlist/pP4kQtV)
-- [**[Scrimba - JS Deep Dive - Types & Conditionals](https://scrimba.com/playlist/p6wbDsY)**](https://scrimba.com/playlist/p6wbDsY)
-
-# **Assignments**
-
-### **Coding Assignment**
-
-**Your assignment for this week can be found [[here](https://replit.com/@CodeTheDream/Javascript-Basics-Assignment)](https://replit.com/@CodeTheDream/Javascript-Basics-Assignment).**
-
-When the link opens you will need to fork the repo (click the fork button). And then follow the instructions in the file created to do your assignment. You will then turn in your forked link once you have finished all of the questions in the assignment.
-
-### **Mindset Assignment**
-
-This week we would just like you to get settled into a good routine, and become familiar with all the different tools you’ll be using throughout the course. Next week will be your first week that has a Mindset Assignment. Welcome to class! Let us (your Cohort Instructional Leader or Mentor(s)) know if you need help with anything!
-
-**When you’ve completed your Coding Assignment, submit your assignment (link to your code on [replit.com](http://replit.com/)) using the [[Homework Assignment Submission Form](https://airtable.com/shrBpqHbS6wgInoF9)](https://airtable.com/shrBpqHbS6wgInoF9).**
-
-**If you need help at all this week finding your way around Slack, this class website, your lesson materials, or replit please reach out to your mentors and/or Cohort Leader.**
+- [Problem-Solving](https://github.com/Code-the-Dream-School/intro-to-programming-borr/wiki/Foundations:-Problem-Solving)
+- [The Odin Project – Fundamentals Part 1](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-1)
+- [The Odin Project – Fundamentals Part 2](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-2)
+- [Scrimba - JS Deep Dive - Variables and Strings](https://scrimba.com/playlist/pP4kQtV)
+- [Scrimba - JS Deep Dive - Types & Conditionals](https://scrimba.com/playlist/p6wbDsY)
