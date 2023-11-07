@@ -7,7 +7,7 @@
 
 # **Lesson Materials**
 
-Students have access to [[Scrimba](https://scrimba.com/allcourses)](https://scrimba.com/allcourses) and all of their courses. Scrimba is an interactive learning platform where students can interact with the video content code editor.
+Students have access to [Scrimba - https://scrimba.com/allcourses](https://scrimba.com/allcourses) and all of their courses. Scrimba is an interactive learning platform where students can interact with the video content code editor.
 
 ### Scrimba
 
