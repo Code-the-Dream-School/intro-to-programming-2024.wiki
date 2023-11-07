@@ -1,5 +1,3 @@
-# Week 1 - JavaScript Basics
-
 # **Learning Objectives**
 
 - What JavaScript is and where it is used
