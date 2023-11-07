@@ -31,11 +31,11 @@ In order to see a particular course’s lesson content you have to first “enro
 
 Afterward, a course menu at the top will allow you to navigate to each lesson
 
-![Screenshot 2023-09-26 at 11.15.33 AM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9ba12ccb-e282-47a8-9417-8d8d5dc50329/0bb49c9f-e640-4301-affe-6fc178715e4f/Screenshot_2023-09-26_at_11.15.33_AM.png)
+![Course Menu](https://github.com/Code-the-Dream-School/intro-to-programming-2024/blob/cc6378bb314a0abf9ca3dc2304ed315d702c3b82/Screenshot%25202023-09-26%2520at%252011.15.33%2520AM.png)
 
 You have to mouse over the course name and a pop-up menu will show each category of options.
 
-![Screenshot 2023-09-26 at 11.17.02 AM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9ba12ccb-e282-47a8-9417-8d8d5dc50329/97f4be2e-eff5-47d8-b3e2-0f7b4f750f79/Screenshot_2023-09-26_at_11.17.02_AM.png)
+![Course Category Options](https://github.com/Code-the-Dream-School/intro-to-programming-2024/blob/cc6378bb314a0abf9ca3dc2304ed315d702c3b82/Screenshot%25202023-09-26%2520at%252011.17.02%2520AM.png)
 
 You can either use the written Odin Project lessons and/or the video lessons in Scrimba.
 
