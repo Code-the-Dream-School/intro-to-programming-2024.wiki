@@ -1,2 +1,2 @@
 Thank you for visiting the Intro to Programming 2024 Wiki.  
-To return to your CTD Learns App click here -> ![CTD Learns App](https://github.com/Code-the-Dream-School/intro-to-programming-2024/blob/aa14e4d38e44c5fc4ea0b66b915828ebca94bcc7/CTDLearnsMini.png)(https://classes.codethedream.org)
+To return to your CTD Learns App click here -> [![CTD Learns App](https://github.com/Code-the-Dream-School/intro-to-programming-2024/blob/aa14e4d38e44c5fc4ea0b66b915828ebca94bcc7/CTDLearnsMini.png)](https://classes.codethedream.org)
