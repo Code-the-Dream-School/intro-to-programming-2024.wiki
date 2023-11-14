@@ -107,8 +107,8 @@ The **`catch()`** method in JavaScript is like the safety net for promises. Just
 
 ![promise catch flow](https://github.com/Code-the-Dream-School/intro-to-programming-2024/blob/41a41459613b5c8e6cc3f9171feebfc1837b0c8e/Screenshot%25202023-09-24%2520at%252010.19.29%2520PM.png)
 
-1. Read [this article about Promises](https://javascript.info/promise-basics)](https://javascript.info/promise-basics)
-2. Read [this second article about Promises](https://dmitripavlutin.com/what-is-javascript-promise/)](https://dmitripavlutin.com/what-is-javascript-promise/)
+1. Read [this article about Promises](https://javascript.info/promise-basics)
+2. Read [this second article about Promises](https://dmitripavlutin.com/what-is-javascript-promise/)
 
 Watch these two short videos on JavaScript Promises:
 
