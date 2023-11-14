@@ -10,10 +10,10 @@ Go through **both** resources (Odin and Scrimba) for this topic as they will hel
 
 For the Odin Project, Go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there too.
 
-- [**[The Odin Project – Asynchronous Code](https://www.theodinproject.com/lessons/node-path-javascript-asynchronous-code)**](https://www.theodinproject.com/lessons/node-path-javascript-asynchronous-code)
-- [**[Scrimba - JavaScript Deep Dive - Async JS - Fix Callback Hell with Promises](https://scrimba.com/learn/javascript/fix-callback-hell-with-promises-cpDzPgHV)**](https://scrimba.com/learn/javascript/fix-callback-hell-with-promises-cpDzPgHV)
-- [**[Scrimba - Introduction ot ES6+ - Promises](https://scrimba.com/learn/introtoes6/promises-cRDZ29H4)**](https://scrimba.com/learn/introtoes6/promises-cRDZ29H4)
-- [**[Scrimba - Introduction to ES6+ - Challenge: Promises](https://scrimba.com/learn/introtoes6/challenge-promises-c6W28vc7)**](https://scrimba.com/learn/introtoes6/challenge-promises-c6W28vc7)
+- [The Odin Project – Asynchronous Code](https://www.theodinproject.com/lessons/node-path-javascript-asynchronous-code)
+- [Scrimba - JavaScript Deep Dive - Async JS - Fix Callback Hell with Promises](https://scrimba.com/learn/javascript/fix-callback-hell-with-promises-cpDzPgHV)
+- [Scrimba - Introduction ot ES6+ - Promises](https://scrimba.com/learn/introtoes6/promises-cRDZ29H4)
+- [Scrimba - Introduction to ES6+ - Challenge: Promises](https://scrimba.com/learn/introtoes6/challenge-promises-c6W28vc7)
 
 ## Synchronous vs. Asynchronous code
 
@@ -35,7 +35,7 @@ In the above example, if you run the code on your machine you will see `greet_o
 
 Now, setTimeout is asynchronous so it runs in the background, allowing code after it to execute while it runs. After 10 seconds, `Asynchronous` will print because we set a time of 10 seconds in setTimeout to execute it after 10 seconds.
 
-1. Read this article about [[synchronous and asynchronous](https://www.telerik.com/blogs/how-javascript-code-gets-executed-synchronous-asynchronous)](https://www.telerik.com/blogs/how-javascript-code-gets-executed-synchronous-asynchronous)
+1. Read this article about [synchronous and asynchronous](https://www.telerik.com/blogs/how-javascript-code-gets-executed-synchronous-asynchronous)
 
 [Watch this video on Async vs Sync](https://www.youtube.com/watch?v=wYRw8f-wrco&t=253s)
 
@@ -53,7 +53,7 @@ const newPromise = new Promise((resolve, reject) => {
 });
 ```
 
-A new promise can be created using the **new** keyword with the [[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/Promise)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/Promise) class. This will create an instance of a promise. Promises can be assigned to variables. The only argument to pass into the Promise constructor is a callback function that has two parameters: **resolve** and **reject.**
+A new promise can be created using the **new** keyword with the [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/Promise) class. This will create an instance of a promise. Promises can be assigned to variables. The only argument to pass into the Promise constructor is a callback function that has two parameters: **resolve** and **reject.**
 
 To manage asynchronous code, promises have **three states:**
 
@@ -105,7 +105,7 @@ myPromise.then((result) => {
 
 The **`catch()`** method in JavaScript is like the safety net for promises. Just like how try/catch blocks work, if the **`catch()`** method doesn't throw an error itself, the function calling it won't know that something went wrong. In simple terms, the promise attached to **`catch()`** only becomes rejected if **`catch()`** encounters an error or returns a promise that also gets rejected. Otherwise, it resolves as if everything went smoothly.
 
-![Screenshot 2023-09-24 at 10.19.29 PM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9ba12ccb-e282-47a8-9417-8d8d5dc50329/6678e27f-2c32-4dd5-97b5-5a272d6fe33c/Screenshot_2023-09-24_at_10.19.29_PM.png)
+![promise catch flow](https://github.com/Code-the-Dream-School/intro-to-programming-2024/blob/41a41459613b5c8e6cc3f9171feebfc1837b0c8e/Screenshot%25202023-09-24%2520at%252010.19.29%2520PM.png)
 
 1. Read [[this](https://javascript.info/promise-basics)](https://javascript.info/promise-basics) about Promises.
 2. Read [[this](https://dmitripavlutin.com/what-is-javascript-promise/)](https://dmitripavlutin.com/what-is-javascript-promise/) next about Promises.
