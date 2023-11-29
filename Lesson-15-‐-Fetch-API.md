@@ -45,7 +45,7 @@ The second parameter is optional it defines the other components of the request 
 - headers - an object whose key-value pairs are header names and values
 - body - value should be a string of the body of the request
 
-The `fetch` function returns a Promise that will be fulfilled when a response comes back from the server. The resolved value of the returned Promise is a [[fetch Response object](https://developer.mozilla.org/en-US/docs/Web/API/Response)](https://developer.mozilla.org/en-US/docs/Web/API/Response) containing information about the response components.
+The `fetch` function returns a Promise that will be fulfilled when a response comes back from the server. The resolved value of the returned Promise is a [fetch Response object](https://developer.mozilla.org/en-US/docs/Web/API/Response) containing information about the response components.
 
 Now watch these two videos on Fetch:
 
