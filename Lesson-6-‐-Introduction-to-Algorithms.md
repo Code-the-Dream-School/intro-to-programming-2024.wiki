@@ -1,10 +1,3 @@
-# **Learning Objectives**
-
-- What is an algorithm
-- Properties of a good algorithm
-- Ideas on how to solve algorithms
-- Practice a few algorithms
-
 # **Lesson Materials**
 
 - **[Scrimba](https://scrimba.com/playlist/p7waXtk) - JavaScript Interview Challenges**
