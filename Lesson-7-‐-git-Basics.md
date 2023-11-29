@@ -1,6 +1,6 @@
 # **Lesson Materials**
 
-**If you are using Odin as your primary learning materials,** please ****go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there also.
+Remember to please go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there also.
 
 - **[The Odin Project – Text Editors](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/text-editors)**
 - **[The Odin Project – Command Line Basics](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/command-line-basics-web-development-101)**
