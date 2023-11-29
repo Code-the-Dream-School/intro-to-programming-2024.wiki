@@ -39,6 +39,6 @@ HTML is the foundational component of a website adding these elements to a web p
 
 ### Tags vs Elements
 
-An HTML element is often made up of two *tags*: an *opening tag* and a *closing tag* (sometimes called a *begin tag* and an *end tag*, respectively). The opening tag begins the HTML element, and it's enclosed in brackets <>.
+An HTML element is often made up of two _tags_: an _opening tag_ and a _closing tag_ (sometimes called a _begin tag_ and an _end tag_, respectively). The opening tag begins the HTML element, and it's enclosed in brackets <>.
 
 An HTML element consists of two tags: an opening tag and a closing tag (such as <h1> and </h1>). The closing tag will always have a /, which signifies the end of an element. HTML text can be grouped into headings or paragraphs.
