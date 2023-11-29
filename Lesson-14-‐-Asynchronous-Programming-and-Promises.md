@@ -1,19 +1,13 @@
-# **Learning Objectives**
+# **Lesson Materials**
 
-- Identify asynchronous programming characteristics
-- What are Promises?
-- How to work with Promises.
+Go through **both** resources (Odin **and** Scrimba) for this topic as they will help you gain a more clear understanding of this topic.
 
-# **Materials**
+Remember to please go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there too.
 
-Go through **both** resources (Odin and Scrimba) for this topic as they will help you gain a more clear understanding of this topic.
-
-For the Odin Project, Go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there too.
-
-- [The Odin Project – Asynchronous Code](https://www.theodinproject.com/lessons/node-path-javascript-asynchronous-code)
-- [Scrimba - JavaScript Deep Dive - Async JS - Fix Callback Hell with Promises](https://scrimba.com/learn/javascript/fix-callback-hell-with-promises-cpDzPgHV)
-- [Scrimba - Introduction ot ES6+ - Promises](https://scrimba.com/learn/introtoes6/promises-cRDZ29H4)
-- [Scrimba - Introduction to ES6+ - Challenge: Promises](https://scrimba.com/learn/introtoes6/challenge-promises-c6W28vc7)
+- **[The Odin Project – Asynchronous Code](https://www.theodinproject.com/lessons/node-path-javascript-asynchronous-code)**
+- **[Scrimba - JavaScript Deep Dive - Async JS - Fix Callback Hell with Promises](https://scrimba.com/learn/javascript/fix-callback-hell-with-promises-cpDzPgHV)**
+- **[Scrimba - Introduction ot ES6+ - Promises](https://scrimba.com/learn/introtoes6/promises-cRDZ29H4)**
+- **[Scrimba - Introduction to ES6+ - Challenge: Promises](https://scrimba.com/learn/introtoes6/challenge-promises-c6W28vc7)**
 
 ## Synchronous vs. Asynchronous code
 
