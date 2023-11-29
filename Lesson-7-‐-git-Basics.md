@@ -1,10 +1,3 @@
-# **Learning Objectives**
-
-- Repositories
-- Commits
-- History
-- GitHub
-
 # **Lesson Materials**
 
 **If you are using Odin as your primary learning materials,** please ****go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there also.
