@@ -1,10 +1,3 @@
-# **Learning Objectives**
-
-- Object Basics
-- Primitive vs Object Types
-- Object Destructuring
-- Manipulating Objects
-
 # **Lesson Materials**
 
 You can either use the written Odin Project lessons or the video lessons in Scrimba.
