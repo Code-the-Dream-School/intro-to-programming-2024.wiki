@@ -1,10 +1,3 @@
-# **Learning Objectives**
-
-- What JavaScript is and where it is used
-- The basic syntax of the JavaScript programming language
-- Basic programming concepts like variables, data types, and conditional statements
-- How to troubleshoot programming problems
-
 # **Lesson Materials**
 
 Students have access to [Scrimba - https://scrimba.com/allcourses](https://scrimba.com/allcourses) and all of their courses. Scrimba is an interactive learning platform where students can interact with the video content code editor.
