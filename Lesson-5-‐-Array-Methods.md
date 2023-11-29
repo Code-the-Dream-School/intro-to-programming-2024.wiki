@@ -1,11 +1,3 @@
-# **Learning Objectives**
-
-- Using Array Methods
-- Understanding about iterative methods
-- Learning about callbacks
-- Creating Higher Order Functions
-- Using existing Array Higher Order Functions (e.g. forEach(), map(), filter(), etc.)
-
 # **Lesson Materials**
 
 - [Scrimba - JS Deep Dive - Arrays](https://scrimba.com/playlist/p7waXtk)
