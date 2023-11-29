@@ -1,25 +1,17 @@
-# **Learning Objectives**
+# **Lesson Materials**
 
-- What is the Fetch API?
-- Write a Basic Fetch Request
-- Handling Errors
-- Posting Data with fetch
-- Using Async/Await instead of default Promise.then()
+Go through **both** resources (Odin **and** Scrimba) for this topic as they will help you gain a more clear understanding of this topic.
 
-# **Materials**
+Remember to please go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there too.
 
-Go through **both** resources (Odin and Scrimba) for this topic as they will help you gain a more clear understanding of this topic.
-
-For the Odin Project, Go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there too.
-
-- **[[The Odin Project – JSON](https://www.theodinproject.com/lessons/node-path-javascript-json)](https://www.theodinproject.com/lessons/node-path-javascript-json)**
-- **[[The Odin Project – Working with APIs](https://www.theodinproject.com/lessons/node-path-javascript-working-with-apis)](https://www.theodinproject.com/lessons/node-path-javascript-working-with-apis)**
-- [**[The Odin Project - Async and Await](https://www.theodinproject.com/lessons/node-path-javascript-async-and-await)**](https://www.theodinproject.com/lessons/node-path-javascript-async-and-await)
-- [**[Scrimba - JS Deep Dive - Async JS - Make Network Requests with fetch()](https://scrimba.com/learn/javascript/make-network-requests-with-fetch-cMqbPES2)**](https://scrimba.com/learn/javascript/make-network-requests-with-fetch-cMqbPES2)
-- [**[Scrimba - JS Deep Dive - Async JS - Challenge: Fetch API](https://scrimba.com/learn/javascript/challenge-fetch-api-cypJnLCL)**](https://scrimba.com/learn/javascript/challenge-fetch-api-cypJnLCL)
-- [**[Scrimba - JS Deep Dive - Async JS - Promises with async-await](https://scrimba.com/learn/javascript/dead-simple-promises-with-async-await-ceMBPMA4)**](https://scrimba.com/learn/javascript/dead-simple-promises-with-async-await-ceMBPMA4)
-- [**Scrimba  - JS Deep Dive - Async JS - Catch Errors with async-await**](https://scrimba.com/learn/javascript/catch-errors-with-async-await-c67ZQ6hp)
-- [**[Scrimba - Introduction to ES6+ - Async & Await](https://scrimba.com/learn/introtoes6/async-await-ckRmnpCM)**](https://scrimba.com/learn/introtoes6/async-await-ckRmnpCM)
+- **[The Odin Project – JSON](https://www.theodinproject.com/lessons/node-path-javascript-json)**
+- **[The Odin Project – Working with APIs](https://www.theodinproject.com/lessons/node-path-javascript-working-with-apis)**
+- **[The Odin Project - Async and Await](https://www.theodinproject.com/lessons/node-path-javascript-async-and-await)**
+- **[Scrimba - JS Deep Dive - Async JS - Make Network Requests with fetch()](https://scrimba.com/learn/javascript/make-network-requests-with-fetch-cMqbPES2)**
+- **[Scrimba - JS Deep Dive - Async JS - Challenge: Fetch API](https://scrimba.com/learn/javascript/challenge-fetch-api-cypJnLCL)**
+- **[Scrimba - JS Deep Dive - Async JS - Promises with async-await](https://scrimba.com/learn/javascript/dead-simple-promises-with-async-await-ceMBPMA4)**
+- **Scrimba  - JS Deep Dive - Async JS - Catch Errors with async-await](https://scrimba.com/learn/javascript/catch-errors-with-async-await-c67ZQ6hp)**
+- **[Scrimba - Introduction to ES6+ - Async & Await](https://scrimba.com/learn/introtoes6/async-await-ckRmnpCM)**
 
 ### The fetch API
 
