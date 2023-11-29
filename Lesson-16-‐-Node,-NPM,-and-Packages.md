@@ -1,14 +1,8 @@
-# **Learning Objectives**
+# **Lesson Materials**
 
-- Understand how Node and NPM work
-- Learn how to install packages
-- Understand about the package.json
+Remember to please go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there too.
 
-# **Materials**
-
-Go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there too.
-
-- [**[The Odin Project – What is Node?](https://www.theodinproject.com/lessons/nodejs-introduction-what-is-nodejs)**](https://www.theodinproject.com/lessons/nodejs-introduction-what-is-nodejs)
+- **[The Odin Project – What is Node?](https://www.theodinproject.com/lessons/nodejs-introduction-what-is-nodejs)**
 
 ### Node
 
