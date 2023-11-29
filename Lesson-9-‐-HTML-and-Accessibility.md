@@ -4,6 +4,7 @@ Remember to please go to each link in this list and read through the content on 
 
 **Note:** The Scrimba course does not cover as much detail as the Odin Project on these topics so only those video lessons as a review of the basics of HTML.
 
+### The Odin Project Links:
 - **[The Odin Project – Introduction to HTML and CSS](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/introduction-to-html-and-css)**
 - **[The Odin Project – Elements and Tags](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/elements-and-tags)**
 - **[The Odin Project – HTML Boilerplate](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/html-boilerplate)**
@@ -14,6 +15,7 @@ Remember to please go to each link in this list and read through the content on 
 - **[The Odin Project - Semantic HTML](https://www.theodinproject.com/lessons/node-path-advanced-html-and-css-semantic-html)**
 - **[The Odin Project - Introduction to Accessibility](https://www.theodinproject.com/lessons/node-path-advanced-html-and-css-introduction-to-web-accessibility)**
 
+### Scrimba Links:
 - **[Scrimba - HTML & CSS Crash Course](https://scrimba.com/learn/introhtmlcss/)**
 - **[Let’s write some HTML!](https://scrimba.com/learn/introhtmlcss/lets-write-some-html-cK2KvaS3)**
 - **[strong and emphasis](https://scrimba.com/learn/introhtmlcss/strong-and-emphasis-cMvZRPT2)**
