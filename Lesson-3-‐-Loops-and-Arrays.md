@@ -1,9 +1,3 @@
-# **Learning Objectives**
-
-- Simplify Repetitive Tasks with Loops
-- Working with ‘for’ Loops
-- Understanding Arrays
-
 # **Lesson Materials**
 
 You can either use the written Odin Project lessons or the video lessons in Scrimba.
