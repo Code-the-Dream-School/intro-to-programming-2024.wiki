@@ -1,9 +1,3 @@
-# **Learning Objectives**
-
-- Encapsulate code with Functions
-- Pass Information Into Functions
-- Arrow Functions
-
 # **Lesson Materials**
 
 You can either use the written Odin Project lessons or the video lessons in Scrimba.
