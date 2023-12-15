@@ -1,5 +1,3 @@
-# **Lesson Materials**
-
 - [Scrimba - JS Deep Dive - Arrays](https://scrimba.com/playlist/p7waXtk)
 - **NOTE: Watch only the rest of the videos in the playlist (the last 3 you were instructed to skip last week).**
 
