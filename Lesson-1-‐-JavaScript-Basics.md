@@ -6,7 +6,7 @@ Students have access to [Scrimba - https://scrimba.com/allcourses](https://scrim
 
 The interface probably will look a little different than other video-based learning tools (e.g. Treehouse, Udemy, etc.). Once logged in you can access the course library from the **Courses** link at the top-right menu. 
 
-![Course Menu[(https://github.com/Code-the-Dream-School/intro-to-programming-2024/blob/cc6378bb314a0abf9ca3dc2304ed315d702c3b82/Screenshot%25202023-09-26%2520at%252011.07.37%2520AM.png?raw=true)
+[Course Menu](https://github.com/Code-the-Dream-School/intro-to-programming-2024/blob/cc6378bb314a0abf9ca3dc2304ed315d702c3b82/Screenshot%25202023-09-26%2520at%252011.07.37%2520AM.png?raw=true)
 
 The Scrimba Courses Library page will show all courses and you can filter by Topic and choose the course you want to look at. Each week, there will be links to specific course lesson material that will cover the topics for that week.
 
