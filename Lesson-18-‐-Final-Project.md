@@ -11,9 +11,9 @@
 
 ## CONTENT:
 - Display the data for at least 2 of the models in the API
-> _Examples: If you choose the use the Weather API, use temperature and condition (rainy/sunny/etc) models. For the Star Wars API, use characters and film title models._
+   - _Examples: If you choose the use the Weather API, use temperature and condition (rainy/sunny/etc) models. For the Star Wars API, use characters and film title models._
 - Include navigation from each model’s page to the other models that are displayed
-> _Example: If you choose to use the Weather API, be able to click between a page that shows temperatures and a page that shows conditions. For the Star Wars API, have a page that shows character information and a page that shows film information._
+   - _Example: If you choose to use the Weather API, be able to click between a page that shows temperatures and a page that shows conditions. For the Star Wars API, have a page that shows character information and a page that shows film information._
 - Issue new GET requests for the linked data to display in the linked pages.
 
 ## FUNCTIONALITY:
