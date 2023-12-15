@@ -1,5 +1,3 @@
-# **Lesson Materials**
-
 - **[Scrimba](https://scrimba.com/playlist/p7waXtk) - JavaScript Interview Challenges**
 - Watch and practice the first 5 videos (with solutions). Try to solve each algorithm before you watch the solution. We will continue with these problems throughout the course as the more you practice the more comfortable you will you get.
 
