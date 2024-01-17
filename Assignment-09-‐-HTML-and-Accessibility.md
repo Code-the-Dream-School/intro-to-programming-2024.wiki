@@ -7,17 +7,20 @@
 ### Assignment: Task List / Deliverables
 Add "boilerplate" HTML code as a starting point that includes all the required elements and meta tags.  While copy and pasting is common practice, this week we want you to write all the boilerplate code from scratch so you understand the parts of it and what their functions are.  REMINDER: HTML uses code called "tags" and "elements". In HTML, an element consists of a "start tag", some content, and an "end tag".  So when describing the <title> element, for example, we're referring to this: `<title>Your Title</title>` Also, keep in mind some HTML elements are "self-closing", meaning that they have one tag that opens and closes at the same time (e.g. `<meta name="description" content="Your description" />`.  
 
-#### First let's define what type of document the browser will be reading.
+#### HTML Boilerplate
+First let's define what type of document the browser will be reading.
    - [ ] Open your index.html file
    - [ ] Define the document type at the top of the file by typing in `<!DOCTYPE html>` on line 1.
    - [ ] Now wrap your Name, About, Experience, and Connect sections and their content that you built last week in an `<html>` element
 
-#### The "head" of an HTML document contains all the page's meta information, such as title and description.  This information helps with web searches and displays the page title in the browser tab.
+#### Head Element
+The "head" of an HTML document contains all the page's meta information, such as title and description.  This information helps with web searches and displays the page title in the browser tab.
    - [ ] Before your name, but after the `<html>` opening tag, insert a `<head>` element.
    - [ ] Inside the <head> element, add a <title> element to title your webpage
    - [ ] Below your <title> element, add additional <meta> elements (at least two) from the meta elements you've learned about and/or find at this resource: [W3Schools HTML Head](https://www.w3schools.com/html/html_head.asp))
 
-#### The "body" of an HTML document contains all the page's visible content.
+#### Body Element
+The "body" of an HTML document contains all the page's visible content.
    - [ ] After the closing </head> tag, begin the body of your page by adding the opening `<body>` element. 
    - [ ] Close the body of your page by adding the closing `</body>` element between your last social media link and the closing `</html>` tag
    - [ ] Make sure all of the content you wrote last week is wrapped in the `<body>` tags
@@ -30,7 +33,8 @@ Add "boilerplate" HTML code as a starting point that includes all the required e
      - [ ] Connect in an `h2` element
      - [ ] Your social media links in `a` elements, and you can also wrap them in `ul` and `li` tags if you wish
 
-#### HTML describes the structure of a webpage using various semantic elements, such as: headings, paragraphs, lists, and more.
+#### Additional Elements
+HTML describes the structure of a webpage using various semantic elements, such as: headings, paragraphs, lists, and more.
    - [ ] Wrap each of the About, Experience, and Connect sections in a `<section>` element.  You'll use this later when you style your webpage to stay organized and apply different style settings to each of the different settings.
    - [ ] Give each of these sections an "id" property with the same name as the section.  Example:  The About section would look like this:
 ```
