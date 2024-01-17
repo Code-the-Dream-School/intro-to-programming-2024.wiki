@@ -16,19 +16,21 @@ Open your index.html file.  For the following instructions you do not need to us
 
 By the end of these instructions, you should have your Name, an About header with a paragraph about yourself, an Experience header with a list of your experience, and a Connect header with at least three links in your index.html file.  You do not need HTML code for any of this content yet, but it is ok if you have added it with this lesson.
 
-3. Once you've made the above changes to your html file, follow the below instructions to push a copy from your local machine like you did at the end of last assignment.  Make sure your code gets copied to GitHub by adding changes to staging, committing the staged changes, and pushing them from your local machine to GitHub:
+### Backup to the cloud
+Once you've made the above changes to your html file, follow the below instructions to push a copy from your local machine like you did at the end of last assignment.  Make sure your code gets copied to GitHub by adding changes to staging, committing the staged changes, and pushing them from your local machine to GitHub:
    - [ ] Check the status of the changes you just made (editing the index.html file) by running `git status` in your terminal
    - [ ] Stage all your changes for commit by running `git add .` in your terminal
    - [ ] Run `git status` again to see how things have changed.  You should get a response indicating changes staged for commit.
    - [ ] Create a commit message for reference.  You can use a different message if you wish.  Run `git commit -m "about, experience, connect sections added"`
    - [ ] Push these changes to your GitHub repository from your local computer by running `git push`
 
-4. Now let's make sure that lesson branch will be reviewed.
+### Submit Assignment
+Now let's make sure that lesson branch will be reviewed.
    - [ ] Go to your GitHub repository page in your web browser now, and you should see a "lesson-8 has a recent push" notice with a green "Compare & pull request" button.  Click that button
    - [ ] Feel free to put notes to yourself or notes for your reviewer in the description (be sure you're including any questions to your reviewer in your assignment submission form though!) and click the green "Create pull request" button.
    - [ ] Copy the address of your pull request page (should look like `https://github.com/yourUsername/name-classname/pull/2`) and paste it into your assignment submission form.
 
-5. What next?
+### What next?
    - If you're on track with class, wait to get feedback and/or the email notice that your assignment review is complete before confirming and merging your pull request to the main branch.
    - If you're behind or are working ahead:  
      - if you're confident your work is accurate, merge your pull request and continue working through class.
