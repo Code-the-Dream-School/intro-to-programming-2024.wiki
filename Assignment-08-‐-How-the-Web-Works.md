@@ -1,10 +1,11 @@
-1. Get organized and write some code!
+### Get organized and write some code!
    - [ ] In your GitHub repository, if you have not yet merged your pull request from last week, merge your open lesson-7 pull request by going to the "Pull Requests" tab of your repository.  Click on your open pull request, then click on the green 'Merge Pull Request" and confirm the merge.  This will update your main branch with the work you did on your lesson-7 branch.
    - [ ] Open your code editor and, in the terminal, make sure you're on your main branch.  If you're still on your lesson-7 branch, you can switch to your main branch by using the git command `git checkout main`.  
    - [ ] Update your local main branch to include your lesson-7 work by pulling your changes from your GitHub repository main.  Use the following git command in your terminal to do this: `git pull origin main`
    - [ ] Still in your terminal, create a new local branch to keep track of just the work you'll do for this assignment by running `git checkout -b lesson-8` in the terminal.  Doing this also copies the lesson-7 work you merged to main and pulled to your local machine so now all your branches should be identical on your local machine.
 
-2. Open your index.html file.  For the following instructions you do not need to use HTML notation yet.  We'll cover HTML next week.  If you have already learned HTML, you can add your code now if you like.  Notations of what type of elements the items should be are in parentheses after the instructions.
+### Assignment: Task List / Deliverables
+Open your index.html file.  For the following instructions you do not need to use HTML notation yet.  We'll cover HTML next week.  If you have already learned HTML, you can add your code now if you like.  Notations of what type of elements the items should be are in parentheses after the instructions.
    - [ ] Type your name on line 1 (h1)
    - [ ] Below your name, add the phrase "About" (h2)
    - [ ] Add a paragraph below that and share a few sentences about yourself (p)
@@ -12,6 +13,8 @@
    - [ ] Under that create a list of places you've worked or projects you've worked on (ul / li)
    - [ ] Under your list add the phrase "Connect" (h2)
    - [ ] Below that, insert links to your email, github, and any social media profiles (LinkedIn, Twitter, Instagram, etc) you would like (a / can also put them in a ul / li if you wish)
+
+By the end of these instructions, you should have your Name, an About header with a paragraph about yourself, an Experience header with a list of your experience, and a Connect header with at least three links in your index.html file.  You do not need HTML code for any of this content yet, but it is ok if you have added it with this lesson.
 
 3. Once you've made the above changes to your html file, follow the below instructions to push a copy from your local machine like you did at the end of last assignment.  Make sure your code gets copied to GitHub by adding changes to staging, committing the staged changes, and pushing them from your local machine to GitHub:
    - [ ] Check the status of the changes you just made (editing the index.html file) by running `git status` in your terminal
