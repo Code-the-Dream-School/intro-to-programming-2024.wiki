@@ -51,12 +51,13 @@ Once you've made the above changes to your html file, follow the below instructi
    - [ ] Create a commit message for reference. You can use a different message if you wish. Run `git commit -m "html boilerplate and html markup done"`
    - [ ] Push these changes to your GitHub repository from your local computer by running `git push`
 
-7. Now let's make sure that lesson branch will be reviewed.
+### Submit Assignment
+Now let's make sure that lesson branch will be reviewed.
    - [ ] Go to your GitHub repository page in your web browser now, and you should see a "lesson-9 has a recent push" notice with a green "Compare & pull request" button. Click that button
    - [ ] Feel free to put notes to yourself or notes for your reviewer in the description (be sure you're including any questions to your reviewer in your assignment submission form though!) and click the green "Create pull request" button.
    - [ ] Copy the address of your pull request page (should look like `https://github.com/yourUsername/name-classname/pull/3`) and paste it into your assignment submission form.
 
-8. What next?
+### What next?
    - If you're on track with class, wait to get feedback and/or the email notice that your assignment review is complete before confirming and merging your pull request to the main branch.
    - If you're behind or are working ahead:
      - if you're confident your work is accurate, merge your pull request and continue working through class.
