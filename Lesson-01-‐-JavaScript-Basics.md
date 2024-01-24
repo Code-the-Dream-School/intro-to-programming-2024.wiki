@@ -1,4 +1,4 @@
-Students have access to [Scrimba - https://scrimba.com/allcourses](https://scrimba.com/allcourses) and all of their courses. Scrimba is an interactive learning platform where students can interact with the video content code editor.
+Students have access to [Scrimba - https://scrimba.com/allcourses](https://scrimba.com/allcourses) and all of their courses. Scrimba is an interactive learning platform where students can interact with the video content code editor.  You should be able to find the link to get free access to scrimba in your class announcements channel in Slack.
 
 ### Scrimba
 
