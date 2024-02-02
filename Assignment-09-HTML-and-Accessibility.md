@@ -45,7 +45,7 @@ HTML describes the structure of a webpage using various semantic elements, such 
 ```
    - [ ] STRETCH GOAL (optional):  Feel free to use even more HTML elements by adding images, navigation menus, etc.
 
-By the end of this assignment, your index.html content should have boilerplate code that allows your web browser to identify what kind of document it's displaying and all your content should be wrapped in appropriate HTML code.
+**_By the end of this assignment, your index.html content should have boilerplate code that allows your web browser to identify what kind of document it's displaying and all your content should be wrapped in appropriate HTML code._**
 
 ### Backup to the cloud
 Once you've made the above changes to your html file, follow the below instructions to push a copy from your local machine like you did at the end of last assignment.  Make sure your code gets copied to GitHub by adding changes to staging, committing the staged changes, and pushing them from your local machine to GitHub:
