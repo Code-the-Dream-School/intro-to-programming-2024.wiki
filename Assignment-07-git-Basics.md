@@ -1,3 +1,7 @@
+### Prepare to code!
+If you don't already have an IDE you prefer to use, and if you haven't yet completed the "Get ready for git!" section from last week's lesson, do so now.  That involves downloading and installing Visual Studio Code and getting yourself familiar with it and it's tools.  So you don't have to jump back to last week, here is the [link to download Visual Studio Code](https://code.visualstudio.com/) and the video on how to find your way around it:
+[Visual Studio Code Info Session with Shawn Clary](https://www.youtube.com/watch?v=R8lusLkuWJQ)
+
 ### Create a new repository 
 Create a new repository in your GitHub account by following these steps:
    - [ ] Go to your GitHub page and click the Repositories tab
