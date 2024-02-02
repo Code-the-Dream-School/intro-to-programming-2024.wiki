@@ -11,51 +11,53 @@
 - [ ] Inside the js folder, create a JavaScript file called `index.js`
 - [ ] Open your `index.html` file
 - [ ] Before the closing `</body>` tag, insert a `<script>` element with a `src` attribute that specifies the relative path to your JavaScript file (i.e. `js/index.js`)
-- [ ] Save and open the index.html in your browser so you can check your changes to your html page as you build the js code below
+- [ ] Save and open the index.html in your browser so you can check your changes to your html page as you build the js code below.  _If you're using VSCode or similar, you should be able to install/may already have an extension that allows you to have a "live" version of your index.html running in your browser that will automatically update when changes in your files are saved so you don't have to keep refreshing your file in your browser._
 
 #### Add a Footer Element
-- [ ] In your index.js file, using DOM manipulation, add a 'footer' child element to your index.html.  Be careful on this step, as different DOM methods (append, appendChild, lasChild, etc.) have different placements.
-- [ ] Remember that you can store the elements in variables to reference the variables and call methods on them easier. 
+- [ ] In your index.js file, using DOM manipulation, add a 'footer' child element to your index.html.  Be careful on this step, as different DOM methods (append, appendChild, lastChild, etc.) have different placements.
+- [ ] Remember that you can store the elements in variables to reference the variables and call methods on them to more easily follow your code. (It's easier to read `body.innerHTML` than it is to read `document.getElementsByTagName("body").innerHTML`)
 
 #### Insert Copyright Text in Footer
 - [ ] Open your `index.js` file
-- [ ] Create a new date object and store it in a variable named `today`
+- [ ] Create a variable named `today` and assign it a new date object
   - hint: `new Date()` constructor
-- [ ] Retrieve the current year from your date object and store it in a variable named `thisYear`
+- [ ] Create a variable named `thisYear` and assign it the current year from your date object. Use a method to do this, don't hardcode "2024" because next year your website will have the wrong year! 
   - hint: `getFullYear` method
-- [ ] Using "DOM Selection", select the `<footer>` element from the DOM and store it in a variable named `footer`
-  - hint: `querySelector` method
-- [ ] Create a new paragraph (`p`) element and store it in a variable named `copyright`
+- [ ] Create a variable named `footer` and assign it the footer element by using "DOM Selection" to select the `<footer>` element from the DOM
+  - hint: `querySelector` method or similar
+- [ ] Create a variable named `copyright` and use it to create a new paragraph (`p`) element
   - hint: `createElement` method
 - [ ] Set the inner HTML of your `copyright` element to display your name and the current year
-  - hint: use `thisYear` variable from earlier
-- [ ] Using "DOM Manipulation", append the `copyright` element to the footer
-  - hint: `appendChild` method
+  - hint: use the `copyright` variable and the `thisYear` variable from earlier
+- [ ] Append the `copyright` element to the footer using "DOM Manipulation"
+  - hint: `appendChild` method or similar
+- [ ] STRETCH GOAL: Use unicode to also include the copyright symbol ( &copy; ) in your footer content
 - [ ] Save and refresh your browser
-  - You should see the text "Your Name 2021" at the bottom of the page
+  - You should see the text "_Your Name_ 2024" at the bottom of the page
 
 #### Add to your Skills Section
 - [ ] Open your `index.html` file
 - [ ] Above the "Connect" section, add a new `<section>` element with an `id` attribute of value "skills"
 - [ ] Inside the new section, add a `<h2>` element that says "Skills"
 - [ ] After the `<h2>` element, add an empty unordered list (`<ul>`) element
-- [ ] Save and refresh your browser
+- [ ] Save and refresh your browser _(or just check your browser for changes if using live extension)_
   - You should see the new "Skills" heading
 
 #### Create List of Skills
 - [ ] Open your `index.js` file
 - [ ] List your technical skills by creating an Array of String values and store it in a variable named `skills`
-- [ ] Using "DOM Selection", select the #skills section by id and store it in a variable named `skillsSection`
+  - Example: `["JavaScript", "HTML", "CSS", "Adobe Photoshop", "GitHub"]`
+- [ ] Create a variable named `skillsSection` and use "DOM Selection" to select the skills section by id
   - hint: `querySelector` or `getElementById` method
-- [ ] Using "DOM Selection", query the `skillsSection` (instead of the entire `document`) to find the `<ul>` element and store it in a variable named `skillsList`
-- [ ] Create a `for` loop to iterate over your `skills` Array, starting at index 0
-- [ ] Inside the loop, create a new list item (`li`) element and store it in a variable named `skill`
+- [ ] Create a variable named `skillsList` and use "DOM Selection" to query the `skillsSection` (instead of the entire `document`) to select the `<ul>` element you created earlier in this assignment
+- [ ] Create a `for` loop to iterate over your `skills` Array
+- [ ] Inside the loop, create a variable named `skill` to create a new list item (`li`) element
   - hint: `createElement` method
-- [ ] On the next line, set the inner text of your `skill` variable to the value of the current Array element
+- [ ] Still inside the loop, use the `skill` variable to set the inner text to the current Array element
   - hint: access the Array element using bracket notation
-- [ ] On the next line, append the `skill` element to the `skillsList` element
+- [ ] The last thing we'll do inside the loop is append the `skill` element to the `skillsList` element
   - hint: `appendChild` method
-- Save and refresh your browser
+- Save and refresh your browser _(or just check your browser for changes if using live extension)_
   - You should see your list of skills beneath the "Skills" heading
 
 ### Backup to the cloud
