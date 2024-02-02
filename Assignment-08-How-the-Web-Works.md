@@ -14,7 +14,7 @@ Open your index.html file.  For the following instructions you do not need to us
    - [ ] Under your list add the phrase "Connect" (h2)
    - [ ] Below that, insert links to your email, github, and any social media profiles (LinkedIn, Twitter, Instagram, etc) you would like (a / can also put them in a ul / li if you wish)
 
-By the end of these instructions, you should have your Name, an About header with a paragraph about yourself, an Experience header with a list of your experience, and a Connect header with at least three links in your index.html file.  You do not need HTML code for any of this content yet, but it is ok if you have added it with this lesson.
+**_By the end of these instructions, you should have your Name, an About header with a paragraph about yourself, an Experience header with a list of your experience, and a Connect header with at least three links in your index.html file.  You do not need HTML code for any of this content yet, but it is ok if you have added it with this lesson._**
 
 ### Backup to the cloud
 Once you've made the above changes to your html file, follow the below instructions to push a copy from your local machine like you did at the end of last assignment.  Make sure your code gets copied to GitHub by adding changes to staging, committing the staged changes, and pushing them from your local machine to GitHub:
