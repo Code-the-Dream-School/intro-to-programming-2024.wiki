@@ -108,7 +108,8 @@ Everyone's style is different and we encourage students to let the style fo thei
 
 ## Open API Project
 Use one of the following open source APIs to create a site that accesses a minimum of 2 data points.  (Example: if using the weather app, you could display (1) the temperature and (2) the weather condition).  
-Open Source API options:
+
+### Open Source API options:
 * [Open-Meteo](https://open-meteo.com/) – a weather API
 * [Spotify](https://beta.developer.spotify.com/documentation/web-api/) – a music API (requires a free Spotify account and use of an access token)
 * [Swapi.Tech](https://www.swapi.tech/) – an API about Star Wars films
@@ -116,6 +117,7 @@ Open Source API options:
 * [ARTIC](https://api.artic.edu/docs/#introduction) – an art API from the Art Institute of Chicago
 * [TheDogAPI](https://thedogapi.com/) or the [TheCatAPI](https://thecatapi.com/) – APIs about (you guessed it!) Dogs or Cats
 * [SampleAPIs](https://sampleapis.com/api-list/coffee) – an API for coffee lovers
+
 Be sure to satisfy the below requirements in your Open API Project:
 
 ### STRUCTURE:
