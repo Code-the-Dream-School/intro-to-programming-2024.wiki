@@ -14,3 +14,9 @@ An algorithm is like a secret recipe that lays out a series of steps. If you sti
 1. Read this [article](https://www.theodinproject.com/lessons/javascript-a-very-brief-intro-to-cs) on Odin. 
 2. Read this [article](https://www.geeksforgeeks.org/introduction-to-algorithms/).  We won’t be getting into the types of algorithms but it’s a good overview of how algorithms are part of a developer’s daily life. 
 3. Once again, same info, but [a video](https://www.khanacademy.org/computing/computer-science/algorithms/intro-to-algorithms/v/what-are-algorithms) from Khan Academy.
+
+# Get ready for git!
+
+Next week you'll be learning about git version control, and you'll start using a cloud-based git repository program called GitHub to complete your coding assignments.  As you'll learn next week, there are several programs developers use as they build, test, and deploy/publish their code.  While you're welcome to use any tools/combination of tools you prefer, we recommend using [Visual Studio Code](https://code.visualstudio.com/).  Visual Studio Code is an IDE (Integrated Development Environment).  IDEs are helpful programs that combine several tools (a text editor, the command line/terminal, file organization, and more) into one program.  If you aren't currently using an IDE of your own preference, you should watch the video below and install Visual Studio Code and suggested extensions in the video this week so you're ready for next week's assignment.
+
+[Visual Studio Code Info Session with Shawn Clary](https://www.youtube.com/watch?v=R8lusLkuWJQ)
