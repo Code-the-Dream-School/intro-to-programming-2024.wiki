@@ -32,6 +32,7 @@ The "body" of an HTML document contains all the page's visible content.
      - [ ] Your listed experiences in a `ul` element, with each individual item in a `li` element
      - [ ] Connect in an `h2` element
      - [ ] Your social media links in `a` elements, and you can also wrap them in `ul` and `li` tags if you wish
+   - [ ] Lastly, at the bottom of the body section, add an empty `footer` element.  We'll add content to this using JavaScript in a few weeks.
 
 #### Additional Elements
 HTML describes the structure of a webpage using various semantic elements, such as: headings, paragraphs, lists, and more.
