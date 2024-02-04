@@ -14,6 +14,8 @@ Your site is probably looking good on your browser, but as you learned the major
  - [ ] Based on if you decided to design mobile-first or desktop first, add your media queries for the other two device types.  Example: if you're designing mobile-first, you'll want to add a media query that handles devices that are tablet sized, and a media query that handles anything larger than the largest tablet size.  
  - [ ] Make a minimum of two changes to at least three elements for each of your media queries.  Example: In your tablet media query, change the font size (1st change) and color (2nd change) of your headers (1st element), change the padding or margin (1st change) and background color (2nd change) of your unordered lists (2nd element), and change the font size (1st change) and font style (2nd change) of your name at the top of your page (3rd element)
 
+ - [ ] STRETCH GOAL: Since we learned about grid layout this week, reformat one or both of your two flexbox sections (Experience or Connect) to be a grid layout instead to give yourself practice using grid.
+
 The above are just suggestions/examples.  As in the past two lessons, we encourage you to make your site an expression of yourself!  Just keep in mind accessibility, because your awesomeness needs to be visible to everyone!  
 
 **_By the end of this lesson you should have at least two media queries defined in your index.css file and those media queries should be changing a minimum of two style properties across at least three of your html elements._**
