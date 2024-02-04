@@ -7,7 +7,6 @@ Remember to please go to each link in this list and read through the content on 
 - **[The Odin Project - Form Basics](https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-form-basics)**
 
 ### Scrimba Links:
-- **[Scrimba - JavaScript Deep Dive](https://scrimba.com/learn/javascript)**
 - **[What is the DOM?](https://scrimba.com/learn/javascript/what-is-the-dom-cRqpaDug)**
 - **[Get Single and Multiple Elements](https://scrimba.com/learn/javascript/get-single-and-multiple-elements-c67DQdu3)**
 - **[Creating and Modifying HTML Elements](https://scrimba.com/learn/javascript/creating-and-modifying-html-elements-cNqQaRSZ)**
