@@ -1,3 +1,22 @@
+This week your coding assignment has two parts again.  The first part is to continue your work on your Open API Project.  The second part is to work on debugging techniques.
+
+## Open API Project
+<details>
+<summary>Click here to see Open API Project Instructions</summary>
+<br>
+This week, focus on accomplishing the following:
+
+ - [ ] Start digging deeper on how you want to display content for either or both of the data points for your site. 
+ - [ ] Start getting some basic styling built
+ - [ ] Build your second fetch for your second data point (or adjust your code so clicking your navigation link for your second data point will change/update your fetch accordingly.
+
+**_By the end of this assignment, you should have made additional progress on your Open API Project.  Since you have another assignment due this week, please submit your most recent pull request link in the "questions" field of your assignment submission form if you'd like your reviewer to check your work in progress._**
+</details>
+
+## Debugging Assignment
+<details>
+<summary>Click here to see Debugging Assignment Instructions</summary>
+<br>
 ### Overview
 
 The purpose of this assignment is to get you comfortable with reading already written code you're unfamiliar with, and let you practice debugging skills.  There are lots of helpful tools in programming that help alert you to something being "not right" in your code.  Before you start working through the Task List below, familiarize yourself with the code.  Try and walk through the code and add comments to help yourself understand what the code is doing currently.  You may even find and fix some bugs by looking through it first!  Then read through the Task List below and use developer tools to find and fix the bugs.  You may find it helpful to do your Mindset Assignment on debugging before starting this assignment.  Find and fix as many bugs as you can this week, and submit your work no matter how far you get with this assignment.  You'll have next week as well to continue working on finding and fixing the bugs/app.
@@ -64,6 +83,7 @@ These items are not necessarily bugs in the code, but rather, missing features t
 - [ ] You should not be able to submit a guessed number higher than 99
 
 - [ ] If there is only one guess left, it should say "guess" (singular) instead of "guesses" (plural)
+</details>
 
 ### Backup to the cloud
 Once you've found as many bugs as you can (and changed the code to fix them) follow the below instructions to push a copy from your local machine like you did at the end of last assignment. Make sure your code gets copied to GitHub by adding changes to staging, committing the staged changes, and pushing them from your local machine to GitHub:
@@ -79,7 +99,7 @@ Now let's make sure that lesson branch will be reviewed.
 
  - [ ] Go to your GitHub repository page in your web browser now, and you should see a "debugging has a recent push" notice with a green "Compare & pull request" button. Click that button
  - [ ] Feel free to put notes to yourself or notes for your reviewer in the description (be sure you're including any questions to your reviewer in your assignment submission form though!) and click the green "Create pull request" button.
- - [ ] Copy the address of your pull request page (should look like https://github.com/yourUsername/intro-to-programming-debugging/pull/1) and paste it into your assignment submission form. 
+ - [ ] Copy the address of your pull request page (should look like https://github.com/yourUsername/intro-to-programming-debugging/pull/1) and paste it into your assignment submission form. Remember to also submit your pull request to your work in progress for your Open API Project in the "questions" field of your form if you'd like your work looked at.
 
 ### What next?
 If you found all 8 bugs and completed all the optional stretch goals, congratulations!
