@@ -8,13 +8,13 @@
 ### Assignment: Task List / Deliverables
 Your site is probably looking good on your browser, but as you learned the majority of users use a mobile device or tablet to view sites.  Let's make your site look good on every device!
 **TIP:** When working with sizing, it's best to use percentages, REMs and EMs.. you can read more about those [here](https://www.linkedin.com/pulse/pixels-vs-em-rem-percent-when-why-use-each-milan-savov).  
- - [ ] Open your index.css file
- - [ ] Determine if you'd like to build your site mobile-first or desktop-first (meaning the code you have in there right now will be the default code for a phone or a desktop/laptop monitor)
- - [ ] Add comment notation to help keep yourself organized and make it easier to find your desktop/tablet/mobile style code sections
- - [ ] Based on if you decided to design mobile-first or desktop first, add your media queries for the other two device types.  Example: if you're designing mobile-first, you'll want to add a media query that handles devices that are tablet sized, and a media query that handles anything larger than the largest tablet size.  
- - [ ] Make a minimum of two changes to at least three elements for each of your media queries.  Example: In your tablet media query, change the font size (1st change) and color (2nd change) of your headers (1st element), change the padding or margin (1st change) and background color (2nd change) of your unordered lists (2nd element), and change the font size (1st change) and font style (2nd change) of your name at the top of your page (3rd element)
+ [ ] Open your index.css file
+ [ ] Determine if you'd like to build your site mobile-first or desktop-first (meaning the code you have in there right now will be the default code for a phone or a desktop/laptop monitor)
+ [ ] Add comment notation to help keep yourself organized and make it easier to find your desktop/tablet/mobile style code sections
+ [ ] Based on if you decided to design mobile-first or desktop first, add your media queries for the other two device types.  Example: if you're designing mobile-first, you'll want to add a media query that handles devices that are tablet sized, and a media query that handles anything larger than the largest tablet size.  
+ [ ] Make a minimum of two changes to at least three elements for each of your media queries.  Example: In your tablet media query, change the font size (1st change) and color (2nd change) of your headers (1st element), change the padding or margin (1st change) and background color (2nd change) of your unordered lists (2nd element), and change the font size (1st change) and font style (2nd change) of your name at the top of your page (3rd element)
 
- - [ ] STRETCH GOAL: Since we learned about grid layout this week, reformat one or both of your two flexbox sections (Experience or Connect) to be a grid layout instead to give yourself practice using grid.
+ [ ] STRETCH GOAL: Since we learned about grid layout this week, reformat one or both of your two flexbox sections (Experience or Connect) to be a grid layout instead to give yourself practice using grid.
 
 The above are just suggestions/examples.  As in the past two lessons, we encourage you to make your site an expression of yourself!  Just keep in mind accessibility, because your awesomeness needs to be visible to everyone!  
 
