@@ -4,9 +4,11 @@ This is the final week of lessons.  Next week you will have no new material to l
 <details>
 <summary>Click here to expand the Portfolio Project rubric</summary>
 <br>
-### General
- - [ ] Project is published on a public GitHub repository
- - [ ] Code executes without errors in the browser
+<h3>General</h3>
+<ul>
+<li>Project is published on a public GitHub repository</li>
+<li>Code executes without errors in the browser</li>
+</ul>
 
 ### Project Structure
  - [ ] README.md (_NOTE:_ this file is typically used to explain how someone can run your code, but it does not need to contain this content for your final project to be acceptable)
