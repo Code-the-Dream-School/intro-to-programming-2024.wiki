@@ -2,7 +2,7 @@ This week you'll have two parts to your coding assignment.  The first completes 
 
 ## Portfolio completion
 
-<details open>
+<details>
 <summary> Click here to expand your Portfolio completion assignment instructions </summary>
 <br>
 <h3>Get organized and write some code!</h3>
@@ -50,7 +50,7 @@ This week you'll have two parts to your coding assignment.  The first completes 
 
 ## Open API Project begins
 
-<details open>
+<details>
 <summary> Click here to expand your Open API Project assignment instructions </summary>
 <br>
 An "open source" means that the source code of something is freely available and can be redistributed and modified.  We have identified several options of open source APIs that allow you to use their data without paying for access to that data.  Use one of the following open source APIs to create a site that accesses a minimum of 2 data points. (Example: if using Open-Meteo, the weather API, you could display (1) the temperature and (2) the weather condition).  Take a look at the options below and decide which one(s) interest you the most.
