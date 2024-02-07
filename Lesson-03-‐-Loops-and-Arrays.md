@@ -2,7 +2,6 @@ You can either use the written Odin Project lessons or the video lessons in Scri
 
 Remember to please go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there too.
 
-- [The Odin Project – Fundamentals Part 3](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-3)
 - [Scrimba - JS Deep Dive - Arrays](https://scrimba.com/playlist/p7waXtk)
 - **NOTE: Watch only the first four (4) videos in this playlist. The rest of the topics we will cover in Week 5.**
 
@@ -25,6 +24,7 @@ Strings and numbers may be our building blocks, but as your scripts get more com
 
 1. [This tutorial](https://www.w3schools.com/js/js_arrays.asp) is a great introduction.
 2. [This article](https://www.w3schools.com/js/js_array_methods.asp) covers some of the most useful built-in array methods. These fundamentals are something you’ll use every day, so don’t rush too much and miss out!
+3. [Web Dev Simplified video](https://www.youtube.com/watch?v=7W4pQQ20nJg) explains an overview of arrays in JavaScript in about 6 minutes.
 
 ## **Knowledge Check**
 
@@ -37,3 +37,5 @@ This section contains questions for you to check your understanding of the lesso
 - [What are some useful array properties?](https://www.w3schools.com/js/js_arrays.asp)
 - [What are some useful array methods?](https://www.w3schools.com/js/js_array_methods.asp)
 - [What are loops useful for?](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Looping_code#why_bother)
+- [What is the break statement?](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Looping_code#exiting_loops_with_break)
+- [What is the continue statement?](https://developer.mozilla.org/en-- US/docs/Learn/JavaScript/Building_blocks/Looping_code#skipping_iterations_with_continue)
