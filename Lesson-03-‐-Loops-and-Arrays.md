@@ -1,7 +1,5 @@
 You can either use the written Odin Project lessons or the video lessons in Scrimba.
 
-Remember to please go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there too.
-
 - [Scrimba - JS Deep Dive - Arrays](https://scrimba.com/playlist/p7waXtk)
 - **NOTE: Watch only the first four (4) videos in this playlist. The rest of the topics we will cover in Week 5.**
 
@@ -9,7 +7,7 @@ The following material is an excerpt from [The Odin Project – Fundamentals Pa
 
 That section also covers Test Driven Development which will be covered later in this class. You can ignore that section.
 
-Go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there also.
+Remember to please go to each link in this list and read through the content on that page. If there are links you are redirected to as you read/work through the content, follow those links as well and read the content there too.
 
 # **Loops**
 
