@@ -2,7 +2,7 @@
 - **NOTE: Watch only the rest of the videos in the playlist (the last 3 you were instructed to skip last week).**
 
 - The section on Intermediate/advanced array magic that you could skip in last week's lesson is here:
-```md
+```jsx
 [Intermediate/advanced array magic](https://www.theodinproject.com/lessons/foundations-fundamentals-part-5#intermediateadvanced-array-magic)
 Besides being a quick and handy way to store data, arrays also have a set of functions for manipulating that data in very powerful ways. Once you begin to master these functions you will start to see ways to use them all over the place! There are really only a handful of these functions… but as you’ll soon see, the possibilities of what you can do with them are near endless.
 
