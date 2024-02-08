@@ -1,16 +1,15 @@
 - [Scrimba - JS Deep Dive - Arrays](https://scrimba.com/playlist/p7waXtk)
 - **NOTE: Watch only the rest of the videos in the playlist (the last 3 you were instructed to skip last week).**
 
-- The section on Intermediate/advanced array magic that you could skip in last week's lesson is here:
-```html
-<h2>Intermediate/advanced array magic</h2>
+- The section on Intermediate/advanced array magic that you could skip in last week's Odin Project Fundamentals part 5 link is here:
 
-<p>Besides being a quick and handy way to store data, arrays also have a set of functions for manipulating that data in very powerful ways. Once you begin to master these functions you will start to see ways to use them all over the place! There are really only a handful of these functions… but as you’ll soon see, the possibilities of what you can do with them are near endless.</p>
-
-<p>Start out by watching [this video](https://www.youtube.com/watch?v=HB1ZC7czKRs) from Wes Bos. To follow along, use your local Javascript30 repository. If you don’t have the repo yet, clone it from [here](https://github.com/wesbos/JavaScript30).
-Watch and code with [Part 2](https://www.youtube.com/watch?v=QNmRfyNg1lw) of Wes Bos’s array series.
-For a more comprehensive and in-depth guide to array methods in JavaScript, you can also check out this [array method guide](https://javascript.info/array-methods). This resource covers each method in detail, with examples and explanations of their usage.</p>
-```
+> ### Intermediate/advanced array magic
+>
+> Besides being a quick and handy way to store data, arrays also have a set of functions for manipulating that data in very powerful ways. Once you begin to master these functions you will start to see ways to use them all over the place! There are really only a handful of these functions… but as you’ll soon see, the possibilities of what you can do with them are near endless.
+>
+> 1. Start out by watching [this video](https://www.youtube.com/watch?v=HB1ZC7czKRs) from Wes Bos. To follow along, use your local Javascript30 repository. If you don’t have the repo yet, clone it from [here](https://github.com/wesbos/JavaScript30).
+> 2. Watch and code with [Part 2](https://www.youtube.com/watch?v=QNmRfyNg1lw) of Wes Bos’s array series.
+> 3. For a more comprehensive and in-depth guide to array methods in JavaScript, you can also check out this [array method guide](https://javascript.info/array-methods). This resource covers each method in detail, with examples and explanations of their usage.
 
 # Callbacks
 
