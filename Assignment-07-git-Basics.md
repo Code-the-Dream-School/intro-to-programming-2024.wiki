@@ -15,8 +15,8 @@ Create a new repository in your GitHub account by following these steps:
 ### Clone to your local machine
 Copy the repository you just created in GitHub to your local computer by following these steps:
    - [ ] On the main Code page of your repository, click the green "Code" button
-   - [ ] Make sure you have HTTPS selected (not SSH or GitHub CLI)
-   - [ ] Click the copy button (two overlapping squares icon) to copy your repository address
+   - [ ] Your lesson walked you through setting up an SSH key with GitHub.  You should select "SSH" as the Local Clone type (not HTTPS or GitHub CLI).
+   - [ ] Click the copy button (two overlapping squares icon) to copy your repository address.  It should look like `git@github.com:yourUsernameHere/firstname-lastname-class.git`
    - [ ] Go to your IDE terminal or your computer terminal.  Make sure you're in the proper directory for where you want to create and store files for your work (ex. your Desktop or a CodeTheDream folder).  Then run `git clone <url>` where the <url> portion is the pasted address you copied in the last step.
 
 ### Get organized and write some code!
