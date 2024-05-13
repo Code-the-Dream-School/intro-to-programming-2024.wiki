@@ -27,7 +27,8 @@ The purpose of this assignment is to get you comfortable with reading already wr
  - [ ] Fork [this GitHub repository](https://github.com/Code-the-Dream-School/intro-to-programming-debugging) to make a copy of it to your GitHub account.  You can do this by clicking the "Fork" button in the top right.
    - [ ] This opens a new page where you can retitle your copy of this repository to `yourname-debugging`
  - [ ] Once you've completed forking the repository, be sure you're looking at your copy (you should see your GitHub username in the top left, not Code-the-Dream-School). 
-   - [ ] Click the green "Code" button, select "SSH" as the Local Clone type (not HTTPS or GitHub CLI), click the copy button (two overlapping squares icon) to copy your repository address. It should look like `git@github.com:yourUsernameHere/yourname-debugging.git` (So a student named Maria Santiago's link would be `git@github.com:mariaDev/maria-santiago-debugging.git`
+   - [ ] Click the green "Code" button, select "SSH" as the Local Clone type (not HTTPS or GitHub CLI), click the copy button (two overlapping squares icon) to copy your repository address. 
+   - [ ] Your copied link should look like `git@github.com:yourUsernameHere/yourname-debugging.git` (EXAMPLE: a student named Maria Santiago would have this link `git@github.com:mariaDev/maria-santiago-debugging.git`)
    - [ ] Clone this repository so that the code is available on your local machine.
    **BE SURE YOU ARE NOT INSIDE YOUR LOCAL FOLDER FOR YOUR PORTFOLIO PROJECT WHEN YOU CLONE THIS REPOSITORY!**
 
