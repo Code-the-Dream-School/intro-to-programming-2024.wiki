@@ -17,6 +17,7 @@ This week, focus on accomplishing the following:
 <details>
 <summary>Click here to see Debugging Assignment Instructions</summary>
 <br>
+
 ### Overview
 
 The purpose of this assignment is to get you comfortable with reading already written code you're unfamiliar with, and let you practice debugging skills.  There are lots of helpful tools in programming that help alert you to something being "not right" in your code.  Before you start working through the Task List below, familiarize yourself with the code.  Try and walk through the code and add comments to help yourself understand what the code is doing currently.  You may even find and fix some bugs by looking through it first!  Then read through the Task List below and use developer tools to find and fix the bugs.  You may find it helpful to do your Mindset Assignment on debugging before starting this assignment.  Find and fix as many bugs as you can this week, and submit your work no matter how far you get with this assignment.  You'll have next week as well to continue working on finding and fixing the bugs/app.
@@ -24,9 +25,9 @@ The purpose of this assignment is to get you comfortable with reading already wr
 ### Getting Started
 
  - [ ] Fork [this GitHub repository](https://github.com/Code-the-Dream-School/intro-to-programming-debugging) to make a copy of it to your GitHub account.  You can do this by clicking the "Fork" button in the top right.
-   - [ ] This opens a new page where you can retitle your copy of this repository.
+   - [ ] This opens a new page where you can retitle your copy of this repository to `yourname-debugging`
  - [ ] Once you've completed forking the repository, be sure you're looking at your copy (you should see your GitHub username in the top left, not Code-the-Dream-School). 
-   - [ ] Click the green "Code" button, select HTTPS, and copy the URL for your repository by clicking the clipboard icon.  
+   - [ ] Click the green "Code" button, select "SSH" as the Local Clone type (not HTTPS or GitHub CLI), click the copy button (two overlapping squares icon) to copy your repository address. It should look like `git@github.com:yourUsernameHere/yourname-debugging.git` (So a student named Maria Santiago's link would be `git@github.com:mariaDev/maria-santiago-debugging.git`
    - [ ] Clone this repository so that the code is available on your local machine.
    **BE SURE YOU ARE NOT INSIDE YOUR LOCAL FOLDER FOR YOUR PORTFOLIO PROJECT WHEN YOU CLONE THIS REPOSITORY!**
 
