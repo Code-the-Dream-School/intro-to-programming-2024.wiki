@@ -1,6 +1,13 @@
+## UPDATE: Scrimba has updated from version 1 to version 2 in May 2024. Some of the screenshots below show you version 1 so you may see something different if you're using version 2. Links for both versions (in case one is not loading properly etc) are below for the first several weeks
+
 You can either use the written Odin Project lessons or the video lessons in Scrimba.
 
-- [Scrimba - JS Deep Dive - Arrays](https://scrimba.com/playlist/p7waXtk)
+VERSION 1:
+- [V1 Scrimba - JS Deep Dive - Arrays](https://v1.scrimba.com/playlist/p7waXtk)
+- **NOTE: Watch only the first four (4) videos in this playlist. The rest of the topics we will cover in Week 5.**
+
+VERSION 2:
+- [V2 Scrimba - JS Deep Dive - Arrays](https://v2.scrimba.com/javascript-deep-dive-c0a)
 - **NOTE: Watch only the first four (4) videos in this playlist. The rest of the topics we will cover in Week 5.**
 
 The following material is an excerpt from The Odin Project – Fundamentals Part 4.  That section also covers Array Methods and Test Driven Development which will be covered later in this class. For convenience we've copied the Loop, Array, and Knowledge Check information from the Fundamentals Part 4 section below.
