@@ -34,8 +34,8 @@ For the Odin Project, Go to each link in this list and read through the content 
 
 - [Problem-Solving](https://github.com/Code-the-Dream-School/intro-to-programming-borr/wiki/Foundations:-Problem-Solving)
 - [The Odin Project – Fundamentals Part 1](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-1)
-- [The Odin Project – Fundamentals Part 2](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-2)
+- [The Odin Project – Fundamentals Part 2](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-2)<br/>
 - [VERSION 1 : Scrimba - JS Deep Dive - Variables and Strings](https://v1.scrimba.com/playlist/pP4kQtV)
-- [VERSION 1 : Scrimba - JS Deep Dive - Types & Conditionals](https://v1.scrimba.com/playlist/p6wbDsY)
+- [VERSION 1 : Scrimba - JS Deep Dive - Types & Conditionals](https://v1.scrimba.com/playlist/p6wbDsY)<br/>
 - [VERSION 2 : Scrimba - JS Deep Dive - Variables and Strings](https://v2.scrimba.com/javascript-deep-dive-c0a)
 - [VERSION 2 : Scrimba - JS Deep Dive - Types & Conditionals](https://v2.scrimba.com/javascript-deep-dive-c0a)
