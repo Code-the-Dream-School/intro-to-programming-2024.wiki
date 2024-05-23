@@ -8,7 +8,7 @@ Remember to please go to each link in this list and read through the content on 
 - [JavaScript.info – Working with Dates and Times](https://javascript.info/date)
 
 VERSION 1:
-- [Scrimba - JS Deep Dive - Functions](https://v1.scrimba.com/playlist/pVLDVUE)
+- [V1 Scrimba - JS Deep Dive - Functions](https://v1.scrimba.com/playlist/pVLDVUE)
 
 VERSION 2:
-- [Scrimba - JS Deep Dive - Functions](https://v2.scrimba.com/javascript-deep-dive-c0a)
+- [V2 Scrimba - JS Deep Dive - Functions](https://v2.scrimba.com/javascript-deep-dive-c0a)
