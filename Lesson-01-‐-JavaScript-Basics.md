@@ -1,3 +1,5 @@
+## UPDATE: Scrimba has updated from version 1 to version 2 in May 2024.  Some of the screenshots below show you version 1 so you may see something different if you're using version 2.  Links for both versions (in case one is not loading properly etc) are below for the first several weeks
+
 Students have access to [Scrimba - https://scrimba.com/allcourses](https://scrimba.com/allcourses) and all of their courses. Scrimba is an interactive learning platform where students can interact with the video content code editor.  You should be able to find the link to get free access to scrimba in your class announcements channel in Slack.
 
 ### Scrimba
@@ -33,5 +35,7 @@ For the Odin Project, Go to each link in this list and read through the content 
 - [Problem-Solving](https://github.com/Code-the-Dream-School/intro-to-programming-borr/wiki/Foundations:-Problem-Solving)
 - [The Odin Project – Fundamentals Part 1](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-1)
 - [The Odin Project – Fundamentals Part 2](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/fundamentals-part-2)
-- [Scrimba - JS Deep Dive - Variables and Strings](https://scrimba.com/playlist/pP4kQtV)
-- [Scrimba - JS Deep Dive - Types & Conditionals](https://scrimba.com/playlist/p6wbDsY)
+- [VERSION 1 : Scrimba - JS Deep Dive - Variables and Strings](https://v1.scrimba.com/playlist/pP4kQtV)
+- [VERSION 1 : Scrimba - JS Deep Dive - Types & Conditionals](https://v1.scrimba.com/playlist/p6wbDsY)
+- [VERSION 2 : Scrimba - JS Deep Dive - Variables and Strings](https://v2.scrimba.com/javascript-deep-dive-c0a)
+- [VERSION 2 : Scrimba - JS Deep Dive - Types & Conditionals](https://v2.scrimba.com/javascript-deep-dive-c0a)
