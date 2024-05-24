@@ -10,15 +10,15 @@ Rememebr to please go to each link in this list and read through the content on 
 - **[The Odin Project – Block and Inline](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/block-and-inline)**
 
 ### Scrimba Links:
-- **[Scrimba - HTML & CSS Crash Course](https://scrimba.com/learn/introhtmlcss)**
-- **[Intro to CSS](https://scrimba.com/learn/introhtmlcss/intro-to-css-c7z36JUW)**
-- **[CSS Basics](https://scrimba.com/learn/introhtmlcss/css-basics-cJ4wZ7Cd)**
-- **[Internal CSS](https://scrimba.com/learn/introhtmlcss/internal-css-cbWKNeuE)**
-- **[External CSS](https://scrimba.com/learn/introhtmlcss/external-css-cPg2GBHV)**
-- **[Classes and IDs](https://scrimba.com/learn/introhtmlcss/classes-and-ids-cR4g49Ug)**
-- **[Intro to the Box Model](https://scrimba.com/learn/introhtmlcss/intro-to-the-box-model-cBgQEzU7)**
-- **[Margin and Padding](https://scrimba.com/learn/introhtmlcss/margin-and-padding-cZnGm2up)**
-- **[Borders](https://scrimba.com/learn/introhtmlcss/borders-cbWmpgfW)**
+- **[Scrimba - HTML & CSS Crash Course](https://v2.scrimba.com/html-css-crash-course-c02l/~00)**
+- **[Intro to CSS](https://v2.scrimba.com/html-css-crash-course-c02l/~08)**
+- **[CSS Basics](https://v2.scrimba.com/html-css-crash-course-c02l/~09)**
+- **[Internal CSS](https://v2.scrimba.com/html-css-crash-course-c02l/~0f)**
+- **[External CSS](https://v2.scrimba.com/html-css-crash-course-c02l/~0g)**
+- **[Classes and IDs](https://v2.scrimba.com/html-css-crash-course-c02l/~0h)**
+- **[Intro to the Box Model](https://v2.scrimba.com/html-css-crash-course-c02l/~0k)**
+- **[Margin and Padding](https://v2.scrimba.com/html-css-crash-course-c02l/~0l)**
+- **[Borders](https://v2.scrimba.com/html-css-crash-course-c02l/~0m)**
 
 ### CSS
 
