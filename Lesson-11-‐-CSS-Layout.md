@@ -8,10 +8,10 @@ Rememebr to please go to each link in this list and read through the content on 
 - **[The Odin Project – Introduction to Flexbox](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/introduction-to-flexbox)**
 
 ### Scrimba Links:
-- **[Scrimba - HTML & CSS Crash Course](https://scrimba.com/learn/introhtmlcss/)**
-- **[A basic layout](https://scrimba.com/learn/introhtmlcss/a-basic-layout-cbWmpeC9)**
-- **[A basic layout - centering an element on the page](https://scrimba.com/learn/introhtmlcss/a-basic-layout-centering-an-element-on-the-page-ckdDNKAV)**
-- **[Creating columns with flexbox](https://scrimba.com/learn/introhtmlcss/creating-columns-with-flexbox-cZnGZDc8)**
-- **[Creating the layout from scratch](https://scrimba.com/learn/introhtmlcss/creating-the-layout-from-scratch-the-html-cdPK6BCv)**
-- **[Creating the layout - The CSS](https://scrimba.com/learn/introhtmlcss/creating-the-layout-the-css-cqR8k6cN)**
-- **[Scrimba - Learn Flexbox](https://scrimba.com/learn/flexbox)**
+- **[Scrimba - HTML & CSS Crash Course](https://v2.scrimba.com/html-css-crash-course-c02l/~00)**
+- **[A basic layout](https://v2.scrimba.com/html-css-crash-course-c02l/~0o)**
+- **[A basic layout - centering an element on the page](https://v2.scrimba.com/html-css-crash-course-c02l/~0p)**
+- **[Creating columns with flexbox](https://v2.scrimba.com/html-css-crash-course-c02l/~0q)**
+- **[Creating the layout from scratch - the HTML](https://v2.scrimba.com/html-css-crash-course-c02l/~0r)**
+- **[Creating the layout - The CSS](https://v2.scrimba.com/html-css-crash-course-c02l/~0s)**
+- **[Scrimba - Learn Flexbox](https://v2.scrimba.com/learn-flexbox-c0k/~00)**
