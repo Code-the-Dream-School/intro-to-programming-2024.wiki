@@ -5,11 +5,11 @@ Remember to please go to each link in this list and read through the content on 
 - **[The Odin Project – JSON](https://www.theodinproject.com/lessons/node-path-javascript-json)**
 - **[The Odin Project – Working with APIs](https://www.theodinproject.com/lessons/node-path-javascript-working-with-apis)**
 - **[The Odin Project - Async and Await](https://www.theodinproject.com/lessons/node-path-javascript-async-and-await)**
-- **[Scrimba - JS Deep Dive - Async JS - Make Network Requests with fetch()](https://scrimba.com/learn/javascript/make-network-requests-with-fetch-cMqbPES2)**
-- **[Scrimba - JS Deep Dive - Async JS - Challenge: Fetch API](https://scrimba.com/learn/javascript/challenge-fetch-api-cypJnLCL)**
-- **[Scrimba - JS Deep Dive - Async JS - Promises with async-await](https://scrimba.com/learn/javascript/dead-simple-promises-with-async-await-ceMBPMA4)**
-- **[Scrimba  - JS Deep Dive - Async JS - Catch Errors with async-await](https://scrimba.com/learn/javascript/catch-errors-with-async-await-c67ZQ6hp)**
-- **[Scrimba - Introduction to ES6+ - Async & Await](https://scrimba.com/learn/introtoes6/async-await-ckRmnpCM)**
+- **[Scrimba - JS Deep Dive - Async JS - Make Network Requests with fetch()](https://v2.scrimba.com/javascript-deep-dive-c0a/~02p)**
+- **[Scrimba - JS Deep Dive - Async JS - Challenge: Fetch API](https://v2.scrimba.com/javascript-deep-dive-c0a/~02q)**
+- **[Scrimba - JS Deep Dive - Async JS - Promises with async-await](https://v2.scrimba.com/javascript-deep-dive-c0a/~02r)**
+- **[Scrimba  - JS Deep Dive - Async JS - Catch Errors with async-await](https://v2.scrimba.com/javascript-deep-dive-c0a/~02s)**
+- **[Scrimba - Introduction to ES6+ - Async & Await](https://v2.scrimba.com/introduction-to-es6-c0t/~0u)**
 
 ### The fetch API
 
