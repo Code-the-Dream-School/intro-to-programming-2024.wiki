@@ -5,4 +5,4 @@ Remember to please go to each link in this list and read through the content on 
 - [The Odin Project – Fundamentals Part 5](https://www.theodinproject.com/lessons/foundations-fundamentals-part-5)
   - You can skip the section on Intermediate/advanced array magic as we'll be looking at that next week!
 - [V2 Scrimba - JS Deep Dive - Objects & Maps](https://v2.scrimba.com/javascript-deep-dive-c0a)
-- **NOTE: You do not have to watch the last (3) videos in this playlist. Those cover a topic that will not be covered in this lesson (i.e. Map).**
+- **NOTE: You do NOT have to watch the last three videos in this playlist ( (1) How Maps Can Do What Objects Can't, (2) Challenge: Your First Map, and (3) Improved Methods with Arrow Functions ). Those cover a topic that will NOT be covered in this lesson (i.e. Map).**
