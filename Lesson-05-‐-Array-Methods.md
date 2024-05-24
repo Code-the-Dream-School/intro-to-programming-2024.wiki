@@ -1,5 +1,5 @@
 - [V2 Scrimba - JS Deep Dive - Arrays](https://v2.scrimba.com/javascript-deep-dive-c0a)
-- **NOTE: Watch only the rest of the videos in the playlist (the last 3 you were instructed to skip two weeks ago).**
+- **NOTE: Watch only the rest of the videos in the playlist (the last 3 you were instructed to skip last week).**
 
 - The section on Intermediate/advanced array magic that you could skip in last week's Odin Project Fundamentals part 5 link is here:
 
