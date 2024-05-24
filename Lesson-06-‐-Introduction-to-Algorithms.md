@@ -1,4 +1,4 @@
-- **[Scrimba](https://scrimba.com/learn/interviewchallenges) - JavaScript Interview Challenges**
+- **[Scrimba](https://v2.scrimba.com/javascript-interview-challenges-c02c/~00) - JavaScript Interview Challenges**
 - Watch and practice the first 5 videos (with solutions). Try to solve each algorithm before you watch the solution. We will continue with these problems throughout the course as the more you practice the more comfortable you will you get.
 
 # Algorithms
