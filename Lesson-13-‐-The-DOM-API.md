@@ -7,8 +7,8 @@ Remember to please go to each link in this list and read through the content on 
 - **[The Odin Project - Form Basics](https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-form-basics)**
 
 ### Scrimba Links:
-- **[What is the DOM?](https://scrimba.com/learn/javascript/what-is-the-dom-cRqpaDug)**
-- **[Get Single and Multiple Elements](https://scrimba.com/learn/javascript/get-single-and-multiple-elements-c67DQdu3)**
-- **[Creating and Modifying HTML Elements](https://scrimba.com/learn/javascript/creating-and-modifying-html-elements-cNqQaRSZ)**
-- **[Dynamically Adding Styles](https://scrimba.com/learn/javascript/dynamically-add-css-styles-cMq8adsG)**
-- **[Understanding and Work with Events](https://scrimba.com/learn/javascript/understand-and-work-with-events-cEKkaDf6)**
+- **[What is the DOM?](https://v2.scrimba.com/javascript-deep-dive-c0a/~02e)**
+- **[Get Single and Multiple Elements](https://v2.scrimba.com/javascript-deep-dive-c0a/~02f)**
+- **[Creating and Modifying HTML Elements](https://v2.scrimba.com/javascript-deep-dive-c0a/~02g)**
+- **[Dynamically Adding Styles](https://v2.scrimba.com/javascript-deep-dive-c0a/~02i)**
+- **[Understand and Work with Events](https://v2.scrimba.com/javascript-deep-dive-c0a/~02j)**
