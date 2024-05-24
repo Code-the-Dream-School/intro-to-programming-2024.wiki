@@ -11,4 +11,4 @@ VERSION 1:
 - [V1 Scrimba - JS Deep Dive - Functions](https://v1.scrimba.com/playlist/pVLDVUE)
 
 VERSION 2:
-- [V2 Scrimba - JS Deep Dive - Functions](https://v2.scrimba.com/javascript-deep-dive-c0a)
+- [V2 Scrimba - JS Deep Dive - Functions](https://v2.scrimba.com/javascript-deep-dive-c0a/~0q)
