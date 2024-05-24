@@ -4,5 +4,5 @@ Remember to please go to each link in this list and read through the content on 
 
 - [The Odin Project – Fundamentals Part 5](https://www.theodinproject.com/lessons/foundations-fundamentals-part-5)
   - You can skip the section on Intermediate/advanced array magic as we'll be looking at that next week!
-- [Scrimba - JS Deep Dive - Objects & Maps](https://scrimba.com/playlist/pE94yuM)
+- [V2 Scrimba - JS Deep Dive - Objects & Maps](https://v2.scrimba.com/javascript-deep-dive-c0a)
 - **NOTE: You do not have to watch the last (3) videos in this playlist. Those cover a topic that will not be covered in this lesson (i.e. Map).**
