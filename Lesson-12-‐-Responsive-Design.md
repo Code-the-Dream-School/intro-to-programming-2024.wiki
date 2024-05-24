@@ -13,5 +13,5 @@ Remember to please go to each link in this list and read through the content on 
 - **[The Odin Project - Advanced Grid Properties](https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-advanced-grid-properties)**
 
 ### Scrimba Links:
-- **[Scrimba - Learn Responsive Web Design](https://scrimba.com/learn/responsive)**
-- **[Scrimba - Learn CSS Grid](https://scrimba.com/learn/cssgrid)**
+- **[Scrimba - Learn Responsive Web Design](https://v2.scrimba.com/learn-responsive-web-design-c029/~01)**
+- **[Scrimba - Learn CSS Grid](https://v2.scrimba.com/learn-css-grid-c02k/~00)**
