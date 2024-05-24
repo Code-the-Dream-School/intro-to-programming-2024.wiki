@@ -41,5 +41,5 @@ VERSION 1:
 - [V1 Scrimba - JS Deep Dive - Types & Conditionals](https://v1.scrimba.com/playlist/p6wbDsY)
 
 VERSION 2: 
-- [V2 Scrimba - JS Deep Dive - Variables and Strings](https://v2.scrimba.com/javascript-deep-dive-c0a)
-- [V2 Scrimba - JS Deep Dive - Types & Conditionals](https://v2.scrimba.com/javascript-deep-dive-c0a)
+- [V2 Scrimba - JS Deep Dive - Variables and Strings](https://v2.scrimba.com/javascript-deep-dive-c0a/~04)
+- [V2 Scrimba - JS Deep Dive - Types & Conditionals](https://v2.scrimba.com/javascript-deep-dive-c0a/~0g)
