@@ -120,7 +120,6 @@ Use one of the following open source APIs to create a site that accesses a minim
 * [ARTIC](https://api.artic.edu/docs/#introduction) – an art API from the Art Institute of Chicago
 * [TheDogAPI](https://thedogapi.com/) or the [TheCatAPI](https://thecatapi.com/) – APIs about (you guessed it!) Dogs or Cats
 * [SampleAPIs](https://sampleapis.com/api-list/coffee) – an API for coffee lovers
-* [Spotify](https://beta.developer.spotify.com/documentation/web-api/) – a music API (requires a free Spotify account and use of an access token)
 
 Be sure to satisfy the below requirements in your Open API Project:
 
