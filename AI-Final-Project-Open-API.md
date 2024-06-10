@@ -6,8 +6,7 @@
 * https://thedogapi.com/
 * https://thecatapi.com/
 * https://sampleapis.com/api-list/coffee
-2. Project should be in a public GitHub repository
-3. Project should, at minimum contain all of the following: 
+2. Project should, at minimum contain all of the following: 
  - An HTML document for the page
  - A CSS document to style the HTML page
  - A JavaScript file containing a minimum of 2 GET requests that have event listeners related to navigation links or buttons
